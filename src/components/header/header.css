@@ -1,0 +1,41 @@
+header{
+    background-image: url('https://zharii.kiev.ua/data/media/32/Ukraine_Odessa_08.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    height: 220px;
+}
+
+.header-container{
+    display: flex;
+    align-items: end;
+    justify-content: space-around;
+    height: 95%;
+}
+
+/*.nav_btn{*/
+
+/*}*/
+
+.nav_btn {
+    display: inline-block;
+    padding: 14px 32px;              /* Размер кнопки */
+    background: rgba(255, 255, 255, 0.15); /* Полупрозрачный белый фон */
+    backdrop-filter: blur(10px);     /* Размытие фона под кнопкой — эффект матового стекла */
+    -webkit-backdrop-filter: blur(10px); /* Для Safari */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Тонкая белая рамка */
+    border-radius: 50px;             /* Скруглённые углы (pill-shape) */
+    color: black;                    /* Белый текст */
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;       /* Плавная анимация */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Лёгкая тень для объёма */
+}
+
+.nav_btn:hover {
+    background: rgba(255, 255, 255, 0.3); /* При наведении — чуть плотнее */
+    transform: translateY(-3px);     /* Лёгкий подъём */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
